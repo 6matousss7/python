@@ -1,0 +1,1 @@
+moje_cislo = 42
